@@ -22,11 +22,11 @@
 
 ## Стек
 
-- **Бэкенд:** FastAPI, Pydantic, httpx, loguru. Менеджер пакетов — `uv`.
+- **Бэкенд:** Python 3.14, FastAPI, Pydantic, httpx, loguru. Менеджер пакетов — `uv`.
   Линт/типы/тесты: ruff + wemake-python-styleguide + mypy + pytest (покрытие ≥85%).
   Кэш ответов — Redis (необязательный: без него сервис просто пересчитывает).
-- **Фронтенд:** Next.js 15 (App Router, **SSR**), React 19, TypeScript. График —
-  собственный SVG без тяжёлых зависимостей.
+- **Фронтенд:** Next.js 16 (App Router, **SSR**), React 19, TypeScript, Node.js 24.
+  График — собственный SVG без тяжёлых зависимостей.
 
 ## Запуск
 

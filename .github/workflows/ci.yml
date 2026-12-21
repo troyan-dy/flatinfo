@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v7
       - name: Установить uv
         # setup-uv больше не публикует плавающие мажорные теги — пиним точную версию.
-        uses: astral-sh/setup-uv@v10.3.2
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
       - name: Зависимости
